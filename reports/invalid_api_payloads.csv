@@ -1,0 +1,74 @@
+transaction_id,valid,errors
+TX001339,False,<root>: 'customer' is a required property
+TX003440,False,amount/value: '103786.33' is not of type 'number'
+TX000214,False,<root>: 'customer' is a required property
+TX002311,False,amount/value: None is not of type 'number'
+TX002537,False,"metadata/channel: 'fax' is not one of ['web', 'mobile', 'pos']"
+TX000162,False,amount/currency: 'NGN' was expected
+TX004244,False,amount/currency: 'NGN' was expected
+TX000665,False,amount/value: -45333.1 is less than or equal to the minimum of 0
+TX004275,False,<root>: 'customer' is a required property
+TX002725,False,amount/value: None is not of type 'number'
+TX002424,False,"metadata/channel: 'fax' is not one of ['web', 'mobile', 'pos']"
+TX002243,False,"amount/value: '82411.47' is not of type 'number' | status: 'done' is not one of ['completed', 'pending', 'refunded']"
+TX001792,False,<root>: 'customer' is a required property | amount/currency: 'NGN' was expected
+TX003130,False,<root>: 'customer' is a required property
+TX000475,False,"metadata/channel: 'fax' is not one of ['web', 'mobile', 'pos']"
+TX004237,False,amount/value: -77796.28 is less than or equal to the minimum of 0
+TX003200,False,"metadata/channel: 'fax' is not one of ['web', 'mobile', 'pos']"
+TX002865,False,amount/value: None is not of type 'number'
+TX000359,False,amount/value: -34143.26 is less than or equal to the minimum of 0
+TX001335,False,amount/value: None is not of type 'number'
+TX004968,False,amount/value: -39310.82 is less than or equal to the minimum of 0
+TX001528,False,amount/value: '54515.6' is not of type 'number'
+TX002514,False,amount/value: None is not of type 'number'
+TX003786,False,<root>: 'customer' is a required property
+TX002020,False,amount/value: None is not of type 'number'
+TX003465,False,<root>: Additional properties are not allowed ('unexpected_field' was unexpected)
+TX000743,False,<root>: 'customer' is a required property
+TX002121,False,<root>: Additional properties are not allowed ('unexpected_field' was unexpected) | customer/email: '' is not a 'email'
+TX003624,False,<root>: 'customer' is a required property
+TX000196,False,<root>: Additional properties are not allowed ('unexpected_field' was unexpected)
+TX001441,False,<root>: 'customer' is a required property
+TX000005,False,amount/value: 'None' is not of type 'number'
+TX004708,False,<root>: 'customer' is a required property
+TX000787,False,<root>: 'customer' is a required property
+TX002806,False,<root>: Additional properties are not allowed ('unexpected_field' was unexpected)
+TX003024,False,amount/value: '12696.41' is not of type 'number'
+TX004584,False,<root>: Additional properties are not allowed ('unexpected_field' was unexpected)
+TX003346,False,<root>: 'customer' is a required property
+TX000450,False,amount/value: None is not of type 'number'
+TX002905,False,"status: 'refund' is not one of ['completed', 'pending', 'refunded']"
+TX003021,False,amount/value: -32008.56 is less than or equal to the minimum of 0
+TX002285,False,amount/value: '41933.13' is not of type 'number'
+TX004489,False,<root>: 'customer' is a required property
+TX002832,False,"metadata/channel: 'fax' is not one of ['web', 'mobile', 'pos']"
+TX003842,False,amount/value: None is not of type 'number'
+TX001950,False,"metadata/channel: 'fax' is not one of ['web', 'mobile', 'pos']"
+TX003276,False,<root>: Additional properties are not allowed ('unexpected_field' was unexpected)
+TX002731,False,amount/value: -9743.15 is less than or equal to the minimum of 0
+TX002741,False,<root>: 'customer' is a required property
+TX000189,False,"customer/id: 'X0001' does not match '^C\\d{4}$' | metadata/channel: 'fax' is not one of ['web', 'mobile', 'pos']"
+TX004932,False,amount/value: None is not of type 'number'
+TX003629,False,amount/value: '54986.32' is not of type 'number'
+TX001662,False,amount/currency: 'NGN' was expected
+TX000738,False,amount/value: -43088.07 is less than or equal to the minimum of 0
+TX001645,False,<root>: 'customer' is a required property
+TX004834,False,amount/value: '59948.88' is not of type 'number' | customer/email: '' is not a 'email'
+TX000460,False,customer/email: '' is not a 'email'
+TX004874,False,customer/email: '' is not a 'email'
+TX000682,False,amount/value: None is not of type 'number'
+TX003840,False,"metadata/channel: 'fax' is not one of ['web', 'mobile', 'pos']"
+TX001838,False,"metadata/channel: 'fax' is not one of ['web', 'mobile', 'pos']"
+TX004063,False,<root>: 'customer' is a required property
+TX004995,False,amount/value: '40616.02' is not of type 'number'
+TX002027,False,customer/email: 'no-at-sign.com' is not a 'email'
+TX003344,False,amount/value: '22339.56' is not of type 'number'
+TX004404,False,amount/value: None is not of type 'number'
+TX002838,False,amount/value: '28488.88' is not of type 'number'
+TX002348,False,"<root>: 'customer' is a required property | status: 'COMPLETE' is not one of ['completed', 'pending', 'refunded']"
+TX002587,False,amount/value: None is not of type 'number'
+TX003669,False,customer/email: '' is not a 'email'
+TX002146,False,<root>: 'customer' is a required property | amount/value: None is not of type 'number'
+TX000222,False,"customer/email: '' is not a 'email' | metadata/channel: 'fax' is not one of ['web', 'mobile', 'pos']"
+TX004494,False,amount/value: '68297.96' is not of type 'number'

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Payments API transaction payload",
+  "type": "object",
+  "required": ["transaction_id", "customer", "amount", "status", "created_at"],
+  "additionalProperties": false,
+  "properties": {
+    "transaction_id": {"type": "string", "pattern": "^TX\\d{6}$"},
+    "customer": {
+      "type": "object",
+      "required": ["id", "email"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^C\\d{4}$"},
+        "email": {"type": "string", "format": "email"}
+      }
+    },
+    "amount": {
+      "type": "object",
+      "required": ["value", "currency"],
+      "properties": {
+        "value": {"type": "number", "exclusiveMinimum": 0},
+        "currency": {"const": "NGN"}
+      }
+    },
+    "status": {"enum": ["completed", "pending", "refunded"]},
+    "created_at": {"type": "string", "format": "date-time"},
+    "metadata": {
+      "type": "object",
+      "properties": {"channel": {"enum": ["web", "mobile", "pos"]}}
+    }
+  }
+}
